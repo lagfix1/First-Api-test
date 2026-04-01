@@ -1,0 +1,23 @@
+{
+  "name": "plataforma",
+  "version": "1.0.0",
+  "description": "Primeira Api",
+  "keywords": [
+    "api"
+  ],
+  "homepage": "https://github.com/lagfix1/First-Api-test#readme",
+  "bugs": {
+    "url": "https://github.com/lagfix1/First-Api-test/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lagfix1/First-Api-test.git"
+  },
+  "license": "ISC",
+  "author": "Mauricio C. Arruda",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
